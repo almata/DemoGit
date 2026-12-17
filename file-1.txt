@@ -3,3 +3,5 @@ Aquest és el meu primer fitxer
 Avui aprenem Git
 
 I després provarem GitHub
+
+Darrera línia
